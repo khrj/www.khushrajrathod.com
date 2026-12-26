@@ -1,4 +1,6 @@
 {
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "dist",
   "headers": [
     {
       "source": "/.well-known/webfinger",

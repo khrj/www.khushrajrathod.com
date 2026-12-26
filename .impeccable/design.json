@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-26T13:27:38.442Z",
+  "title": "Khushraj Rathod’s design system",
+  "extensions": {
+    "colorMeta": {
+      "blue": {
+        "role": "primary",
+        "displayName": "Cobalt",
+        "canonical": "#234bfa",
+        "tonalRamp": [
+          "oklch(15% 0.040 265)",
+          "oklch(27% 0.105 265)",
+          "oklch(39% 0.170 265)",
+          "oklch(51% 0.215 265)",
+          "oklch(63% 0.170 265)",
+          "oklch(75% 0.120 265)",
+          "oklch(87% 0.060 265)",
+          "oklch(95% 0.020 265)"
+        ]
+      },
+      "deep": {
+        "role": "primary",
+        "displayName": "Deep cobalt",
+        "canonical": "#1237da",
+        "tonalRamp": [
+          "oklch(15% 0.040 265)",
+          "oklch(27% 0.105 265)",
+          "oklch(39% 0.170 265)",
+          "oklch(51% 0.215 265)",
+          "oklch(63% 0.170 265)",
+          "oklch(75% 0.120 265)",
+          "oklch(87% 0.060 265)",
+          "oklch(95% 0.020 265)"
+        ]
+      },
+      "competition": {
+        "role": "primary",
+        "displayName": "Competition blue",
+        "canonical": "#2349ef",
+        "tonalRamp": [
+          "oklch(15% 0.040 265)",
+          "oklch(27% 0.105 265)",
+          "oklch(39% 0.170 265)",
+          "oklch(51% 0.215 265)",
+          "oklch(63% 0.170 265)",
+          "oklch(75% 0.120 265)",
+          "oklch(87% 0.060 265)",
+          "oklch(95% 0.020 265)"
+        ]
+      },
+      "page": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f8f9fb",
+        "tonalRamp": [
+          "oklch(15% 0.002 265)",
+          "oklch(27% 0.006 265)",
+          "oklch(39% 0.010 265)",
+          "oklch(51% 0.013 265)",
+          "oklch(63% 0.010 265)",
+          "oklch(75% 0.007 265)",
+          "oklch(87% 0.004 265)",
+          "oklch(95% 0.001 265)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#12141b",
+        "tonalRamp": [
+          "oklch(15% 0.003 266)",
+          "oklch(27% 0.008 266)",
+          "oklch(39% 0.014 266)",
+          "oklch(51% 0.017 266)",
+          "oklch(63% 0.014 266)",
+          "oklch(75% 0.010 266)",
+          "oklch(87% 0.005 266)",
+          "oklch(95% 0.002 266)"
+        ]
+      },
+      "body": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#414652",
+        "tonalRamp": [
+          "oklch(15% 0.004 266)",
+          "oklch(27% 0.011 266)",
+          "oklch(39% 0.017 266)",
+          "oklch(51% 0.022 266)",
+          "oklch(63% 0.017 266)",
+          "oklch(75% 0.012 266)",
+          "oklch(87% 0.006 266)",
+          "oklch(95% 0.002 266)"
+        ]
+      },
+      "subtle": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "canonical": "#565e70",
+        "tonalRamp": [
+          "oklch(15% 0.006 265)",
+          "oklch(27% 0.015 265)",
+          "oklch(39% 0.024 265)",
+          "oklch(51% 0.030 265)",
+          "oklch(63% 0.024 265)",
+          "oklch(75% 0.017 265)",
+          "oklch(87% 0.008 265)",
+          "oklch(95% 0.003 265)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#d9dee7",
+        "tonalRamp": [
+          "oklch(15% 0.004 265)",
+          "oklch(27% 0.009 265)",
+          "oklch(39% 0.015 265)",
+          "oklch(51% 0.019 265)",
+          "oklch(63% 0.015 265)",
+          "oklch(75% 0.011 265)",
+          "oklch(87% 0.005 265)",
+          "oklch(95% 0.002 265)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(39% 0.000 0)",
+          "oklch(51% 0.000 0)",
+          "oklch(63% 0.000 0)",
+          "oklch(75% 0.000 0)",
+          "oklch(87% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Name"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Program entries"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptive text"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Dates"
+      },
+      "hint": {
+        "displayName": "Hint",
+        "purpose": "Pass gesture prompt"
+      }
+    },
+    "shadows": [
+      {
+        "name": "pass",
+        "value": "inset 0 -2px 1px #0002, inset 0 1px 1px white, .12em .22em .32em #12121218, .6em 1em 1.7em #14141421, 1.25em 2em 3em #11111110",
+        "purpose": "pass depth"
+      },
+      {
+        "name": "strap",
+        "value": "drop-shadow(.25em .35em .27em #1111112e)",
+        "purpose": "strap depth"
+      },
+      {
+        "name": "medal",
+        "value": "drop-shadow(-.4rem 1.3rem 1.2rem #12121252)",
+        "purpose": "medal depth"
+      }
+    ],
+    "motion": [
+      {
+        "name": "flip",
+        "value": "transform .65s cubic-bezier(.22,.76,.19,1)",
+        "purpose": "Pass face change"
+      },
+      {
+        "name": "link",
+        "value": "color .15s, background-color .15s, text-decoration-color .15s",
+        "purpose": "Link and summary hover"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "62rem"
+      },
+      {
+        "name": "menu",
+        "value": "52rem"
+      },
+      {
+        "name": "stack",
+        "value": "42rem"
+      },
+      {
+        "name": "icons",
+        "value": "27rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Get in touch",
+      "kind": "button",
+      "refersTo": "contact",
+      "description": "Primary email link.",
+      "html": "<a class=\"ds-primary\" href=\"mailto:khushraj.rathod@gmail.com\"><svg viewBox=\"0 0 24 24\" class=\"ds-icon\" aria-hidden=\"true\"><rect x=\"2\" y=\"4.5\" width=\"20\" height=\"15\" rx=\"3\"/><path d=\"m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6\"/></svg>Get in touch</a>",
+      "css": ".ds-icon{width:1.2em;height:1.2em;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}a,summary,button{font:700 1rem Manrope,sans-serif;color:var(--ink,#12141b);text-decoration:none;cursor:pointer}a:hover,a:active{color:var(--deep,#1237da)}:focus-visible{outline:3px solid var(--blue,#234bfa);outline-offset:5px}@media(prefers-reduced-motion:no-preference){a,summary{transition:color .15s, background-color .15s, text-decoration-color .15s}}a{display:inline-flex;align-items:center;color:white}a:hover,a:active{color:white}a{min-height:48px;gap:.65rem;padding:0 1.25rem;border-radius:.7rem;background:var(--blue,#234bfa)}a:hover,a:active{background:var(--deep,#1237da)}.ds-icon{stroke-width:1.85}"
+    },
+    {
+      "name": "Résumé",
+      "kind": "button",
+      "refersTo": "resume",
+      "description": "Direct PDF link.",
+      "html": "<a class=\"ds-resume\" href=\"Resume.pdf\" type=\"application/pdf\" target=\"_blank\" rel=\"noopener\" aria-label=\"Résumé (PDF, opens in a new tab)\">Résumé <svg viewBox=\"0 0 24 24\" class=\"ds-icon\" aria-hidden=\"true\"><path d=\"M5 19 19 5M5 5h14v14\"/></svg></a>",
+      "css": ".ds-icon{width:1.2em;height:1.2em;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}a,summary,button{font:700 1rem Manrope,sans-serif;color:var(--ink,#12141b);text-decoration:none;cursor:pointer}a:hover,a:active{color:var(--deep,#1237da)}:focus-visible{outline:3px solid var(--blue,#234bfa);outline-offset:5px}@media(prefers-reduced-motion:no-preference){a,summary{transition:color .15s, background-color .15s, text-decoration-color .15s}}a{display:inline-flex;align-items:center;color:white}a:hover,a:active{color:white}a{font-size:.94rem;min-height:43px;gap:.6rem;padding:0 1.1rem;border-radius:.65rem;background:var(--ink,#12141b)}a:hover,a:active{background:var(--blue,#234bfa)}.ds-icon{width:1.1em}"
+    },
+    {
+      "name": "Section links",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Masthead navigation.",
+      "html": "<nav id=\"sections\" aria-label=\"Main\">\n        <a href=\"#experience\">Experience</a>\n        <a href=\"#projects\">Projects</a>\n        <a href=\"#worldskills\">WorldSkills</a>\n        <a href=\"#workshops\">Workshops</a>\n      </nav>",
+      "css": ".ds-icon{width:1.2em;height:1.2em;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}a,summary,button{font:700 1rem Manrope,sans-serif;color:var(--ink,#12141b);text-decoration:none;cursor:pointer}a:hover,a:active{color:var(--deep,#1237da)}:focus-visible{outline:3px solid var(--blue,#234bfa);outline-offset:5px}@media(prefers-reduced-motion:no-preference){a,summary{transition:color .15s, background-color .15s, text-decoration-color .15s}}nav{display:flex;flex-wrap:wrap;gap:clamp(1.4rem,2.7vw,2.4rem);background:var(--page,#f8f9fb)}a{align-content:center;min-height:44px;font-size:.94rem;font-weight:650}"
+    },
+    {
+      "name": "Project row",
+      "kind": "custom",
+      "refersTo": "project",
+      "description": "An outbound project link.",
+      "html": "<a class=\"ds-project\" href=\"https://teledrive.khushrajrathod.com\">\n          <svg viewBox=\"0 0 24 24\" class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 18H6a4 4 0 1 1 .5-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9h-1m-5 3V12m-3.5 3.5L12 12l3.5 3.5\"/></svg>\n          <div><h3>TeleDrive</h3><p>A Python tool that backs up files to Telegram’s Saved Messages.</p></div>\n          <svg viewBox=\"0 0 24 24\" class=\"ds-icon ds-out\" aria-hidden=\"true\"><path d=\"M5 19 19 5M5 5h14v14\"/></svg>\n        </a>",
+      "css": ".ds-icon{width:1.2em;height:1.2em;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}a,summary,button{font:700 1rem Manrope,sans-serif;color:var(--ink,#12141b);text-decoration:none;cursor:pointer}a:hover,a:active{color:var(--deep,#1237da)}:focus-visible{outline:3px solid var(--blue,#234bfa);outline-offset:5px}@media(prefers-reduced-motion:no-preference){a,summary{transition:color .15s, background-color .15s, text-decoration-color .15s}}a{display:grid;grid-template-columns:auto 1fr auto;gap:1.2rem;padding-block:1.75rem;border-top:1px solid var(--line,#d9dee7)}h3{font:800 1.22rem/1.35 Manrope,sans-serif;letter-spacing:-.026em;margin:0}p{font:500 .96rem/1.6 Manrope,sans-serif;margin:.25rem 0 0;color:var(--body,#414652)}.ds-icon:first-child{width:1.65rem;height:1.65rem;stroke-width:1.7;color:var(--blue,#234bfa)}.ds-out{color:var(--subtle,#565e70);margin-top:.16em}a:hover .ds-out,a:active .ds-out{color:currentColor}"
+    },
+    {
+      "name": "Results disclosure",
+      "kind": "custom",
+      "refersTo": "coverage",
+      "description": "Competition coverage links.",
+      "html": "<details>\n            <summary>Results &amp; coverage</summary>\n            <div class=\"ds-coverage\">\n              <div>\n                <h3>State gold</h3>\n                <a href=\"https://www.instagram.com/p/DUd8Cdmjk5f/\">BITS Goa on Instagram</a>\n                <a href=\"https://www.linkedin.com/posts/director-bits-pilani-k-k-birla-goa-campus-337759247_bits-pilani-k-k-birla-goa-campus-student-share-7425392588897026048-lBM6\">Director, BITS Goa</a>\n                <a href=\"https://www.linkedin.com/posts/department-of-csis-bits-pilani-goa-campus_indiaskills2025-goldwinner-skillindia-activity-7425409788001488896-Q4-G\">Department of CSIS</a>\n              </div>\n              <div>\n                <h3>Regional gold</h3>\n                <a href=\"https://www.instagram.com/p/DU7zMX9EgLW/\">WorldSkills India on Instagram</a>\n                <a href=\"https://x.com/WorldSkillsInd/status/2024414284844060839\">WorldSkills India on X</a>\n              </div>\n              <div>\n                <h3>National gold</h3>\n                <a href=\"https://worldskillsindia.co.in/pdf/india-skills-national-competition-2025-26-result.pdf\">Official results (PDF)</a>\n                <a href=\"https://www.instagram.com/p/DW1KEEzDxQS\">BITS Pilani on Instagram</a>\n                <a href=\"https://www.linkedin.com/posts/birla-institute-of-technology-and-science-pilani---goa-campus_bitsgoa-indiaskills-worldskills2026-activity-7447259813442527232-hSJH\">BITS Pilani on LinkedIn</a>\n                <a href=\"https://www.linkedin.com/in/director-bits-pilani-k-k-birla-goa-campus-337759247/\">Director’s LinkedIn</a>\n              </div>\n            </div>\n          </details>",
+      "css": ".ds-icon{width:1.2em;height:1.2em;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}a,summary,button{font:700 1rem Manrope,sans-serif;color:var(--ink,#12141b);text-decoration:none;cursor:pointer}a:hover,a:active{color:var(--deep,#1237da)}:focus-visible{outline:3px solid var(--blue,#234bfa);outline-offset:5px}@media(prefers-reduced-motion:no-preference){a,summary{transition:color .15s, background-color .15s, text-decoration-color .15s}}details{background:#2349ef;color:white;font-family:Manrope,sans-serif}summary{font-weight:750;display:flex;align-items:center;gap:.8em;min-height:44px;list-style:none;color:white}summary:after{content:\"\";width:.55rem;height:.55rem;border:solid white;border-width:0 2px 2px 0;transform:rotate(45deg)}details[open] summary:after{transform:rotate(225deg)}details :focus-visible{outline-color:white}details a{display:table;color:white;padding-block:.55rem;font-size:.93rem;font-weight:550;text-decoration:underline;text-decoration-color:#ffffff88}details a:hover,details a:active,summary:hover,summary:active{color:white;text-decoration:underline;text-underline-offset:.25em}.ds-coverage{margin-top:1.75rem;border-top:1px solid #ffffff6e}"
+    },
+    {
+      "name": "Conference pass reverse",
+      "kind": "custom",
+      "refersTo": "pass-back",
+      "description": "Competition face of the pass.",
+      "html": "<button type=\"button\" class=\"ds-back\"><svg viewBox=\"0 0 24 24\" class=\"ds-icon\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"15\" r=\"7\"/><path d=\"M8 9 3 2h6l4 6m-2-3 3-3h6l-5 6M12 13v4m-2-2h4\"/></svg><strong>Medal for Excellence</strong>\n                <span>IT Network Systems Administration</span>\n                <span class=\"ds-result\">Team India<br>WorldSkills Shanghai 2026</span></button>",
+      "css": ".ds-icon{width:1.2em;height:1.2em;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}a,summary,button{font:700 1rem Manrope,sans-serif;color:var(--ink,#12141b);text-decoration:none;cursor:pointer}a:hover,a:active{color:var(--deep,#1237da)}:focus-visible{outline:3px solid var(--blue,#234bfa);outline-offset:5px}@media(prefers-reduced-motion:no-preference){a,summary{transition:color .15s, background-color .15s, text-decoration-color .15s}}button{box-sizing:border-box;width:20em;height:26.3em;display:flex;flex-direction:column;align-items:flex-start;border:none;background:var(--blue,#234bfa);color:white;font:500 14px Manrope,sans-serif;text-align:left;border-radius:1.25em;padding:2.9em 1.8em 2em;box-shadow:inset 0 -2px 1px #0002, inset 0 1px 1px white, .12em .22em .32em #12121218, .6em 1em 1.7em #14141421, 1.25em 2em 3em #11111110}button:hover{cursor:grab}button:active{cursor:grabbing}.ds-icon{width:4em;height:4em;stroke-width:1.35}strong{font-size:2.38em;line-height:1.04;letter-spacing:-.04em;margin:.5em 0 .45em}span{line-height:1.55;font-weight:600}.ds-result{padding-top:1em;margin-top:auto;width:100%;border-top:1px solid #ffffff70}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Conference Pass and Program",
+    "overview": "A portrait hangs from the masthead on a woven strap. The blue asterisk on the pass repeats the mark beside the name in the navigation. A handwritten invitation makes the pass feel like something a visitor can pick up.\n\nBelow the introduction, the page reads like a printed program. Strong headings, fine rules and aligned dates make the entries easy to scan. The medal casts a shadow across a blue field that marks the competition result.",
+    "keyCharacteristics": [
+      "Cool paper and cobalt accents",
+      "Heavy, tightly spaced names and titles",
+      "Ruled entries with tabular dates",
+      "Tangible pass and medal"
+    ],
+    "rules": [
+      {
+        "name": "The Focus Rule",
+        "body": "Outline keyboard focus in cobalt with a 3px stroke and 5px offset. Switch to white inside the competition section.",
+        "section": "colors"
+      },
+      {
+        "name": "The Physical Objects Rule",
+        "body": "Give the strap, pass and medal cast shadows. Keep program rows and controls flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do align dates with tabular numerals and keep role notes under their titles on wide screens.",
+      "Do keep the pass proportions tied to a single width using 20em across and 26.3em high."
+    ],
+    "donts": [
+      "Don't give project or workshop rows cast shadows. Separate them with 1px rules.",
+      "Don't animate the pass flip or swing when reduced motion is requested."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "7972f364a04150b98c4a4df2e5747a86a39f59cc62069abb8eb8bd62442deb74"
+  }
+}
