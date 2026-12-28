@@ -152,6 +152,8 @@ h1 span { color: var(--blue); }
   transition: transform .65s cubic-bezier(.22,.76,.19,1);
 }
 .pass.flipped .faces { transform: rotateY(180deg); }
+/* Give both faces a transform so Firefox hides the portrait during a flip. */
+.front { transform: rotateY(0deg); }
 .face {
   position: absolute;
   inset: 0;
@@ -211,12 +213,13 @@ h1 span { color: var(--blue); }
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  overflow: clip;
   padding: 2.9em 1.8em 2em;
   background: var(--blue);
   color: white;
   text-align: left;
 }
-.back .icon { width: 4em; height: 4em; stroke-width: 1.35; }
+.back img { width: 5.25em; height: auto; margin: -3.4em 0 0 -.5em; filter: drop-shadow(.15em .3em .3em #12121245); }
 .back strong { font-size: 2.38em; line-height: 1.04; letter-spacing: -.04em; margin: .5em 0 .45em; }
 .back span { line-height: 1.55; font-weight: 600; }
 .back .result { padding-top: 1em; margin-top: auto; width: 100%; border-top: 1px solid #ffffff70; }
@@ -258,9 +261,6 @@ h3 { font-size: 1.22rem; line-height: 1.35; font-weight: 800; letter-spacing: -.
   margin-top: .25rem;
   border-radius: .8rem;
 }
-.logo.icon { color: white; padding: .68rem; stroke-width: 1.85; }
-.engineering { background: var(--blue); }
-.security { background: var(--ink); }
 .lab { background: white; border: 1px solid var(--line); padding: .22rem; }
 .job .note { grid-column: 2 / -1; max-width: 71ch; margin-top: .6rem; font-size: .965rem; color: var(--subtle); }
 .when { font-variant-numeric: tabular-nums; font-size: .95rem; color: var(--subtle); font-weight: 600; }
@@ -411,7 +411,7 @@ footer a { gap: .4rem; }
   .world-layout, .coverage, .workshops { display: block; }
   .world h2 { font-size: clamp(1.85rem, 7.25vw, 3rem); }
   .world p:first-of-type { margin-top: 2.75rem; font-size: 1.105rem; }
-  .award { right: -2%; width: 28%; top: -1.35rem; }
+  .award { right: -2%; width: min(30%, 8rem); top: -1.35rem; }
   .world p { max-width: none; }
   .coverage { width: 100%; margin-top: 1rem; }
   .coverage div + div { margin-top: 1.5rem; }

@@ -1,4 +1,11 @@
 {
-  "prompt": "Original Blender illustration of a commemorative medal with the site asterisk mark.",
-  "createdAt": "2026-12-26T13:10:47.738Z"
+  "prompt": "Blender reconstruction of the WorldSkills Shanghai 2026 Medal for Excellence, with interlocking gold-toned facets, an embossed WorldSkills mark and a patterned navy ribbon.",
+  "references": [
+    "https://worldskills.org/media/news/first-view-medals-48th-worldskills-competition/",
+    "https://www.samrowlands.org.uk/news/sam-rowlands-ms-congratulates-coleg-cambria-apprentice",
+    "https://www.worldskillsnetherlands.nl/nieuws/uitslag-worldskills-shanghai-2026",
+    "https://www.xinhuanet.com/photo/20260908/6d26b06e415547739ada43e5e023825c/c.html",
+    "https://worldskills.org/application/themes/worldskills_org/img/logo/logo.svg"
+  ],
+  "createdAt": "2026-12-28T00:51:56.000Z"
 }

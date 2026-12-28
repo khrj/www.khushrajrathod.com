@@ -23,4 +23,6 @@ Open [the local preview](http://127.0.0.1:8000/). The build recreates `dist/` ea
 
 ## Assets
 
-The portrait comes from the original site. The lanyard and commemorative medal are custom Blender renders. The medal uses the personal site emblem. GitHub and LinkedIn marks come from [Simple Icons](https://simpleicons.org/). The experience list uses the [DaSH Lab icon](https://www.dashlab.in/thumbs/dashlab_logo_white_bg.png?v=1), [Hack Club’s square icon](https://assets.hackclub.com/icon-square.svg) and two original role icons. Manrope and Caveat are distributed with their open font licenses in `assets/fonts/`.
+The portrait comes from the original site. The lanyard and medal are Blender renders. The medal on the pass and in the WorldSkills section follows the [Shanghai 2026 design](https://worldskills.org/media/news/first-view-medals-48th-worldskills-competition/) and [this photo of a Medal for Excellence](https://www.samrowlands.org.uk/news/sam-rowlands-ms-congratulates-coleg-cambria-apprentice).
+
+The experience list uses [Stripe’s square mark](https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg), the [DaSH Lab icon](https://www.dashlab.in/thumbs/dashlab_logo_white_bg.png?v=1), [HackerOne’s H1 glyph](https://www.hackerone.com/company/logo) and [Hack Club’s square icon](https://assets.hackclub.com/icon-square.svg). GitHub and LinkedIn marks come from [Simple Icons](https://simpleicons.org/). Manrope and Caveat are distributed with their open font licenses in `assets/fonts/`.
